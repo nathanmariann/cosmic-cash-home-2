@@ -276,3 +276,15 @@ SCRUM #37: separate price-api.html with simulated retailer connections, sync pro
 
 ## v7.7 — Prototype Design History
 Added external Home Design Evolution link and searchable historical build timeline. Dates derived from archive metadata; missing build slots explicitly marked. No phone UI changes.
+
+## v7.8 — Design evolution and navigation cleanup
+Added the supplied SCRUM #22 original two-screen Bill Pay image to Design Evolution. Removed the redundant SCRUM #37 placeholder from Shopping Planner; access remains through Best Price Finder. No Bill Pay functionality changes.
+
+## v7.9 — Card Authorizations design evolution
+Added the supplied original SCRUM #20 two-screen design. No changes to Card Authorizations functionality.
+
+## v8.0 — Settings Design Evolution
+Each Settings tab shows only its corresponding design reference. Database references remain separate; VPN designs remain on the VPN page. Updated history counts and version filter.
+
+## v8.1 — Dec 01, 2026
+Removed redundant SCRUM #14 v5.4 screenshots; embedded archived SCRUM #33 wireframe image. Working interfaces unchanged.
