@@ -267,3 +267,12 @@ Punch list #5: risk-responsive growth chart and color accents; previous design a
 
 ## v7.3
 Eight testing corrections: header links, credit gauge, alert icons, seven-day bill highlighting, investment tabs, knowledge icons, home chart spacing/colors, budget palette. Browser rendering not verified in build environment.
+
+## v7.5
+SCRUM #16 Updates tab: local preferences, simulated release check and installation history. No real background updates or network enforcement.
+
+## v7.6
+SCRUM #37: separate price-api.html with simulated retailer connections, sync progress, local preferences and shared sample prices. Auto refresh runs only while API page is open.
+
+## v7.7 — Prototype Design History
+Added external Home Design Evolution link and searchable historical build timeline. Dates derived from archive metadata; missing build slots explicitly marked. No phone UI changes.
