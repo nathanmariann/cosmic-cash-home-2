@@ -288,3 +288,6 @@ Each Settings tab shows only its corresponding design reference. Database refere
 
 ## v8.1 — Dec 01, 2026
 Removed redundant SCRUM #14 v5.4 screenshots; embedded archived SCRUM #33 wireframe image. Working interfaces unchanged.
+
+## v8.2 — Dec 1, 2026
+SCRUM #62: In-phone transfer completion/scheduled confirmation popup with amount, source, destination, date and Done button. Demo only.
