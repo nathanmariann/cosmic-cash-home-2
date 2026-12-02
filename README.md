@@ -291,3 +291,6 @@ Removed redundant SCRUM #14 v5.4 screenshots; embedded archived SCRUM #33 wirefr
 
 ## v8.2 — Dec 1, 2026
 SCRUM #62: In-phone transfer completion/scheduled confirmation popup with amount, source, destination, date and Done button. Demo only.
+
+## v8.3 — December 1, 2026
+Standard back chevron on all 29 application subpages. Previous app navigation uses browser history when the predecessor is a recognized app page; direct entry falls back to Home. Signed-out restrictions retained.

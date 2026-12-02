@@ -17,3 +17,9 @@
 .cc-scrum-label { color:#6540a8; font-size:11px; font-weight:700; letter-spacing:.055em; line-height:1.4; margin:4px 0 8px; }
 .phone-screen > .cc-scrum-label { text-align:center; }
 .cc-lock-scrum { color:#fff; font-size:11px; letter-spacing:.06em; }
+
+/* Shared previous-app-page chevron */
+.auth-header>.cc-app-back,.goal-header>.cc-app-back{display:flex;align-items:center;justify-content:center;flex:0 0 24px;width:24px;height:38px;color:#252344;background:transparent;text-decoration:none;border:0;padding:0;margin:0;box-sizing:border-box}
+.cc-app-back svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.cc-app-back:focus-visible{outline:2px solid #6540c9;outline-offset:1px;border-radius:5px}
+.session-locked .cc-app-back{display:none!important}
