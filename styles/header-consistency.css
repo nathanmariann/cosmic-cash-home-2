@@ -23,3 +23,10 @@
 .cc-app-back svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .cc-app-back:focus-visible{outline:2px solid #6540c9;outline-offset:1px;border-radius:5px}
 .session-locked .cc-app-back{display:none!important}
+
+/* v8.4: consistent enlarged animated header logo; preserve intrinsic 201:120 ratio. */
+.app-header .saturn-logo,.app-header .saturn-art,.auth-header .auth-brand img,.goal-header .goal-brand-art{width:90.0145px;height:53.74px;object-fit:contain;flex:0 0 auto}
+.app-header{min-height:61px}
+.auth-header,.goal-header{min-height:58px}
+/* Allow brand text to wrap on narrow screens without displacing header controls. */
+.auth-header .auth-brand strong,.app-header .brand{overflow-wrap:anywhere}

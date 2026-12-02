@@ -294,3 +294,6 @@ SCRUM #62: In-phone transfer completion/scheduled confirmation popup with amount
 
 ## v8.3 — December 1, 2026
 Standard back chevron on all 29 application subpages. Previous app navigation uses browser history when the predecessor is a recognized app page; direct entry falls back to Home. Signed-out restrictions retained.
+
+## v8.4 — December 1, 2026
+- Standardized all 30 app header logos to 53.74px height, with original aspect ratio. Lock and login panel artwork unchanged.
