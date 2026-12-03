@@ -14,7 +14,7 @@
 <link href="styles/styles.css" rel="stylesheet"/>
 <link href="styles/design-history.css" rel="stylesheet"/>
 
-</link><link href="styles/color-polish.css" rel="stylesheet"/><link rel="stylesheet" href="styles/test-corrections.css"/><script src="scripts/app-back.js" defer></script><link href="styles/header-consistency.css" rel="stylesheet"/></head>
+</link><link href="styles/color-polish.css" rel="stylesheet"/><link rel="stylesheet" href="styles/test-corrections.css"/><script src="scripts/app-back.js" defer></script><link href="styles/header-consistency.css" rel="stylesheet"/><link rel="stylesheet" href="styles/balance-projection.css"/><link rel="stylesheet" href="styles/popup-containment.css"></head>
 <body>
 <main class="stage">
 <div class="stage-heading">
@@ -51,19 +51,16 @@
 <section class="balance-card" id="home">
 <div class="balance-top">
 <span>Available Financial Balance</span>
-<button aria-label="Open account details" class="arrow-button" data-feature="Account &amp; Updates" data-story="FEATURE PREVIEW">
-        ›
-       </button>
+
 </div>
 <div class="balance-amount">
        $47,000
       </div>
-<div class="balance-foot"><div class="balance-links"><button data-feature="Savings &amp; Round Up" data-route="savings.html" data-story="SCRUM #28 · SPRINT 4" type="button">Savings</button><span aria-hidden="true">·</span><button data-feature="Disposable Income Budget" data-story="SCRUM #25 · SPRINT 2" type="button">Budget</button></div>
+<div class="balance-foot"><div class="balance-links"><button data-feature="Savings &amp; Round Up" data-route="savings.html" data-story="SCRUM #28 · SPRINT 4" type="button">Savings</button><button data-feature="Disposable Income Budget" data-story="SCRUM #25 · SPRINT 2" type="button">Budget</button></div>
 <span class="balance-caption">
         Across your linked accounts
        </span>
-<span aria-hidden="true" class="balance-planet">
-</span>
+
 </div>
 </section>
 <nav aria-label="Quick actions" class="quick-actions">
@@ -97,9 +94,7 @@
 <section aria-label="Monthly income and expenses" class="summary-grid">
 <button class="summary-card income-card" data-feature="Cumulative Income" data-story="SCRUM #19 · SPRINT 1">
 <span class="summary-label">
-        This Month's
-        <br/>
-        Income
+        Current Income
        </span>
 <span class="summary-bottom">
 <strong>
@@ -112,9 +107,7 @@
 </button>
 <button class="summary-card expense-card" data-feature="Cumulative Expenses" data-story="SCRUM #18 · SPRINT 1">
 <span class="summary-label">
-        This Month's
-        <br/>
-        Expenses
+        Current Expense
        </span>
 <span class="summary-bottom">
 <strong>
@@ -127,66 +120,23 @@
 </button>
 </section>
 <section class="analytics-card">
-<button class="analytics-heading" data-feature="Income - Expenses - Investments Analytics" data-story="SCRUM #17 · SPRINT 1 | SCRUM #36 · SPRINT 4 | SCRUM #14 · SPRINT 1 | SCRUM #33 · SPRINT 4">
+<button class="analytics-heading" aria-label="Open Income, Expenses and Investments analytics" data-feature="Income - Expenses - Investments Analytics" data-story="SCRUM #17 · SPRINT 1 | SCRUM #36 · SPRINT 4 | SCRUM #14 · SPRINT 1 | SCRUM #33 · SPRINT 4">
 <span class="analytics-title">
-<span class="bars-icon">
-         ▥
-        </span>Income - Expenses - Investments</span>
-<span class="analytics-arrow">
-        ›
-       </span>
+<span class="bars-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M3 3v26h26" fill="none" stroke="#514075" stroke-width="2" stroke-linecap="round"/><rect x="7" y="17" width="5" height="9" rx="1" fill="#32985e"/><rect x="14" y="10" width="5" height="16" rx="1" fill="#e47779"/><rect x="21" y="5" width="5" height="21" rx="1" fill="#8054ce"/></svg></span>Income - Expenses - Investments</span>
+
 </button>
 <div aria-label="Financial detail pages" class="chart-legend">
 <a class="legend-button" href="income.html"><i class="legend-income"></i>Income</a>
 <button class="legend-button" data-feature="Cumulative Expenses" data-story="SCRUM #18 · SPRINT 1" type="button"><i class="legend-expense"></i>Expenses</button>
 <a class="legend-button" href="investments.html"><i class="legend-investment"></i>Investments</a>
 </div>
-<div aria-label="Grouped monthly chart of income, expenses, and investment performance from January through April; illustrative values" class="chart">
-<div class="chart-month">
-<div class="bar-pair">
-<i style="height:70px">
-</i>
-<i style="height:44px">
-</i>
-<i class="investment-bar" style="height:27px" title="Sample monthly investment performance"></i></div>
-<span>
-         Jan
-        </span>
-</div>
-<div class="chart-month">
-<div class="bar-pair">
-<i style="height:84px">
-</i>
-<i style="height:57px">
-</i>
-<i class="investment-bar" style="height:36px" title="Sample monthly investment performance"></i></div>
-<span>
-         Feb
-        </span>
-</div>
-<div class="chart-month">
-<div class="bar-pair">
-<i style="height:92px">
-</i>
-<i style="height:64px">
-</i>
-<i class="investment-bar" style="height:46px" title="Sample monthly investment performance"></i></div>
-<span>
-         Mar
-        </span>
-</div>
-<div class="chart-month">
-<div class="bar-pair">
-<i style="height:81px">
-</i>
-<i style="height:51px">
-</i>
-<i class="investment-bar" style="height:33px" title="Sample monthly investment performance"></i></div>
-<span>
-         Apr
-        </span>
-</div>
-</div>
+<div class="projection-slot"><section class="balance-projection" aria-labelledby="projectionTitle">
+<button type="button" class="projection-open" aria-label="Expand balance projection" aria-expanded="false">Expand chart ↗</button><div class="projection-head"><h2 id="projectionTitle">Balance Projection</h2><div class="projection-toggle" role="group" aria-label="Projection mode"><button type="button" data-mode="history" aria-pressed="false">History</button><button type="button" data-mode="forecast" aria-pressed="true">Forecast</button></div></div>
+<div class="projection-summary"><output id="projectionImpact" aria-live="polite"></output><div id="projectionKey"><span>Current pace</span><span>Simulated</span></div></div>
+<svg id="projectionPlot" viewBox="0 0 340 150" role="img" aria-label="Sample monthly balance projection"></svg>
+<div id="projectionControls"><label for="projectionExpense" id="projectionExpenseLabel">Monthly Expenses</label><div class="projection-adjust"><input id="projectionExpense" type="range" min="1800" max="3800" step="50" value="2400" aria-label="Simulated monthly expenses"><div class="projection-presets" role="group" aria-label="Additional monthly savings"><button type="button" data-extra="100" aria-pressed="false">+$100</button><button type="button" data-extra="250" aria-pressed="true">+$250</button><button type="button" data-extra="500" aria-pressed="false">+$500</button></div></div></div>
+<small class="projection-note">Illustrative forecast · Today represents April in sample data.</small>
+</section></div>
 </section>
 <nav aria-label="Main navigation" class="bottom-nav">
 <button aria-label="Lock app" class="bottom-item lock-nav" id="lockNav" title="Lock app"><img alt="" class="cc-nav-art" src="images/cc-lock.svg"/><span>Lock</span></button>
@@ -354,5 +304,5 @@
 </div>
 <script src="scripts/app.js">
 </script>
-<script src="scripts/home-score-color.js"></script></body>
+<script src="scripts/home-score-color.js"></script><script src="scripts/balance-projection.js"></script><script src="scripts/popup-containment.js"></script></body>
 </html>

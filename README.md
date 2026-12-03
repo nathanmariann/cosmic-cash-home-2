@@ -310,3 +310,21 @@ Demo email registration, timed SMS verification, recovery and eight single-use b
 
 ## v8.8 — Dedicated login entry
 Share login.html with first-time testers. Opening it requires a new demo sign-in, even if a session was active. Registration and verification reuse the Settings login logic; successful verification opens index.html. Existing Settings logout behavior remains unchanged. Demo only.
+
+## v8.9 — Dec 03, 2026
+Home: removed unused balance arrow and redundant analytics arrow, equal-width Savings and Budget buttons, larger multicolor chart icon linking to overview.
+
+## v9.0 — Dec 03, 2026
+SCRUM #75: Home balance projection replaces bar chart. Sample Jan–Apr history, May–Aug forecast, expense slider and additional monthly savings presets. Baseline expenses $2,800; default $2,400 plus $250 extra savings produces $2,600 extra by August. Existing navigation unchanged.
+
+### v9.1
+Compact Home balance projection with floating controls and two-second idle collapse; fixed Home screen height.
+
+### v9.2 — December 3, 2026
+Compact Home income and expense cards, single-line labels, fixed phone height and unchanged projection interactions.
+
+## v9.3 — Dec 3, 2026
+Constrain app dialogs and expanded projection to phone bounds; replace native alert/confirm calls with in-app dialogs. Browser permission and file picker UI remain browser controlled.
+
+## v9.4 — Dec 3, 2026
+Home balance amount reduced from 38px to 31px and balance panel from 137px to 117px to reclaim space above bottom navigation.

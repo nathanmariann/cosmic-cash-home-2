@@ -253,3 +253,12 @@ button{font:inherit}
 .saturn-art{mix-blend-mode:normal}
 
 .feature-group .feature-complete{border-top:1px solid #f0eef7;padding:8px 0;margin:0;color:#77758f;font-size:14px;line-height:1.4}
+
+/* v8.9 Home panel refinement */
+.balance-foot .balance-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:none;gap:10px}
+.balance-foot .balance-links button{width:100%;margin:0}
+.analytics-heading{align-items:center;justify-content:flex-start}
+.analytics-title{align-items:center;gap:8px}
+.analytics-title .bars-icon{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;flex:0 0 32px}
+.bars-icon svg{display:block;width:100%;height:100%}
+.analytics-heading:focus-visible{outline:2px solid #8054ce;outline-offset:3px;border-radius:5px}
