@@ -328,3 +328,6 @@ Constrain app dialogs and expanded projection to phone bounds; replace native al
 
 ## v9.4 — Dec 3, 2026
 Home balance amount reduced from 38px to 31px and balance panel from 137px to 117px to reclaim space above bottom navigation.
+
+### v9.5
+Home analytics heading: explicit 32px multicolor graph icon column and separate heading text to its right. Existing navigation and projection unchanged.

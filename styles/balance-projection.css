@@ -12,3 +12,9 @@
 .phone-screen .balance-card{height:117px;padding:12px 19px 10px}
 .phone-screen .balance-amount{font-size:31px;line-height:1.15;letter-spacing:-1px;margin:2px 0 5px}
 .phone-screen .analytics-card{margin-bottom:12px}
+
+/* v9.5: explicit graph icon and heading columns, preserving the compact row. */
+.phone-screen .analytics-heading .analytics-title{display:grid;grid-template-columns:32px minmax(0,1fr);align-items:center;gap:8px;width:100%;min-height:32px;text-align:left}
+.phone-screen .analytics-heading .bars-icon{display:block;width:32px;height:32px;visibility:visible;opacity:1}
+.phone-screen .analytics-heading .bars-icon svg{display:block;width:32px;height:32px;visibility:visible;opacity:1}
+.phone-screen .analytics-heading .analytics-label{min-width:0;font-size:clamp(11px,3.6vw,14px);line-height:1.2}
