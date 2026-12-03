@@ -307,3 +307,6 @@ Standard back chevron on all 29 application subpages. Previous app navigation us
 
 ## v8.7 — Dec 03, 2026
 Demo email registration, timed SMS verification, recovery and eight single-use backup codes. Demo account records and password digests persist across logout; other app data is cleared. Not production authentication.
+
+## v8.8 — Dedicated login entry
+Share login.html with first-time testers. Opening it requires a new demo sign-in, even if a session was active. Registration and verification reuse the Settings login logic; successful verification opens index.html. Existing Settings logout behavior remains unchanged. Demo only.
