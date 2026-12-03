@@ -300,3 +300,10 @@ Standard back chevron on all 29 application subpages. Previous app navigation us
 
 ## v8.5 — December 2, 2026
 - SCRUM #23: corrected semicircular credit gauge background and moved bureau selection buttons above gauge. Existing sample score, history and freeze logic retained.
+
+## v8.6 — Dec 2, 2026
+- Larger credit bureau buttons below gauge.
+- Price API location button uses browser geolocation (HTTPS/localhost, permission required); coordinates and accuracy displayed only in memory, not transmitted to retailers. Automatic location refresh requires granted permission and runs on the connections view alongside simulated prices.
+
+## v8.7 — Dec 03, 2026
+Demo email registration, timed SMS verification, recovery and eight single-use backup codes. Demo account records and password digests persist across logout; other app data is cleared. Not production authentication.

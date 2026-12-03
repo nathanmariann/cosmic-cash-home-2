@@ -13,3 +13,5 @@
 .score-hero .bureau-tabs button[data-bureau="TransUnion"]{color:#007c96;}
 .score-hero .bureau-tabs button[aria-pressed="true"]{background:#fff;border-color:#e8ceff;box-shadow:0 0 0 2px #321677;}
 .score-hero .bureau-tabs button:focus-visible{outline:2px solid white;outline-offset:3px;}
+
+.score-hero .bureau-tabs button{font-size:14px;font-weight:800;padding:10px 2px;white-space:nowrap;}
