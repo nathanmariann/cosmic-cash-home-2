@@ -376,3 +376,6 @@ Page-specific documented build history and left-side design references on all 31
 
 ## v11.0
 Reviewer login presentation restored; Home course subtitle updated. Reviewer entry: login.html. Demo accounts are browser-local; use fictional credentials.
+
+## v11.1 — SCRUM #12
+Displayed the 30-day or major-update 2FA re-authentication policy in Settings > Authentication. This is a display-only policy; no new enforcement.
