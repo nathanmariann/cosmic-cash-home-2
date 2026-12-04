@@ -7,20 +7,19 @@
 <title>
    Cosmic Cash | Financial Goals
   </title>
-<link href="styles/styles.css" rel="stylesheet">
-<link href="styles/goals.css" rel="stylesheet"/>
+<link href="styles/styles.css" rel="stylesheet"/>
+<link href="styles/goals.css" rel="stylesheet">
 <link href="styles/design-history.css" rel="stylesheet"/>
-
-</link><link href="styles/color-polish.css" rel="stylesheet"/><link rel="stylesheet" href="styles/test-corrections.css"/><script src="scripts/app-back.js" defer></script><link href="styles/header-consistency.css" rel="stylesheet"/><link rel="stylesheet" href="styles/popup-containment.css"></head>
+</link><link href="styles/color-polish.css" rel="stylesheet"/><link href="styles/test-corrections.css" rel="stylesheet"/><script defer="" src="scripts/app-back.js"></script><link href="styles/header-consistency.css" rel="stylesheet"/><link href="styles/popup-containment.css" rel="stylesheet"/><link href="styles/goals-projection.css" rel="stylesheet"/><link href="styles/presentation.css" rel="stylesheet"/></head>
 <body>
-<main class="goal-wrap">
+<main class="goal-wrap cc-presentation">
 <div class="goal-phone">
 <div class="goal-statusbar">
      9:41
      <span class="status-symbols"><span aria-label="Cellular signal" class="signal-icon"><i></i><i></i><i></i><i></i></span><span aria-label="Wi-Fi signal" class="wifi-icon"></span><span aria-label="Battery level" class="battery-icon"><i></i></span></span>
 </div>
 <div class="goal-content">
-<header class="goal-header"><a class="cc-app-back" href="index.html" aria-label="Back to previous app page" title="Back"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></a><a aria-label="Return home" class="goal-share-logo" href="index.html"><img alt="" class="goal-brand-art" src="images/saturn-logo.gif"/></a>
+<header class="goal-header"><a aria-label="Back to previous app page" class="cc-app-back" href="index.html" title="Back"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg></a><a aria-label="Return home" class="goal-share-logo" href="index.html"><img alt="" class="goal-brand-art" src="images/saturn-logo.gif"/></a>
 <div>
 <small>
 <a class="goal-share-name" href="index.html">COSMIC CASH</a>
@@ -38,51 +37,7 @@
       SCRUM #13 · SPRINT 2
      </span>
 </div>
-<section aria-label="Combined monthly savings and investment progress" class="monthly-chart-section">
-<article class="monthly-chart-card combined-chart">
-<div class="monthly-chart-head">
-<div>
-<h3>
-         Savings &amp; Investment Progress
-        </h3>
-<p>
-         Month-by-month balances toward your goals
-        </p>
-</div>
-</div>
-<div class="combined-legend">
-<span>
-<i class="savings-key">
-</i>
-        Savings
-       </span>
-<span>
-<i class="investment-key">
-</i>
-        Investments
-       </span>
-</div>
-<div aria-label="Grouped vertical bar chart comparing savings and investment values for June through November" class="combined-chart-plot" id="combinedChart" role="img">
-</div>
-<div class="combined-goal-labels">
-<span>
-        Savings target:
-        <b>
-         $15,000
-        </b>
-</span>
-<span>
-        Investment target:
-        <b>
-         $25,000
-        </b>
-</span>
-</div>
-<p class="combined-chart-note">
-       Purple = savings · Teal = investments. Both series share the same dollar scale for accurate comparison. Sample data only.
-      </p>
-</article>
-</section>
+<section class="monthly-chart-section"><button aria-haspopup="dialog" class="gp-compact" id="openProjection"><strong>Financial Progress &amp; Projections ↗</strong><span id="gpBalances"></span><svg aria-label="Four-week financial projection" id="gpSmall" role="img" viewbox="0 0 320 150"></svg><small>Tap to explore four-week micro goals</small></button></section>
 <div class="goal-section-heading">
 <h2>
       My savings goals
@@ -104,12 +59,13 @@
 <a aria-label="Return to Home" href="index.html"><img alt="" class="cc-nav-art" src="images/cc-home.svg"/><span>Home</span></a>
 <a aria-current="page" class="selected" href="goals.html"><img alt="" class="cc-nav-art" src="images/cc-goals.svg"/><span>Goals</span></a>
 <a href="insights.html"><img alt="" class="cc-nav-art" src="images/cc-insights.svg"/><span>Insights</span></a>
-<a href="index.html"><img alt="" class="cc-nav-art" src="images/cc-shopping.svg"/><span>Shopping</span></a>
+<a href="shopping.html"><img alt="" class="cc-nav-art" src="images/cc-shopping.svg"/><span>Shopping</span></a>
 </nav>
 <div class="goal-homebar">
 </div>
 </div>
-<aside aria-label="Financial Goals design history" class="goal-history">
+
+<div class="cc-design-column"><aside aria-label="Financial Goals design history" class="goal-history">
 <div class="goal-history-heading">
 <span class="goal-history-eyebrow">DESIGN EVOLUTION</span>
 <h2>Where it started</h2>
@@ -119,18 +75,40 @@
 <img alt="Original black-and-white Financial Goals prototype with a progress chart and Vacation and Emergency Fund cards" loading="lazy" src="images/goals-original-prototype.png"/>
 </a>
 <div class="goal-history-foot"><span>Original prototype</span><span>Early wireframe</span></div>
-<p class="goal-history-hint">Select the snapshot to view it larger.</p>
-</aside>
-</main>
-<dialog id="goalDialog">
+<h2>Team projection concept</h2><a class="goal-history-image" href="images/goals-projection-team.png" rel="noopener" target="_blank"><img alt="Team four-week projection wireframe" src="images/goals-projection-team.png"/></a><p class="goal-history-hint">Select the snapshot to view it larger.</p>
+</aside></div><aside aria-label="Page build history" class="cc-build-column"><h2>Build History</h2><p class="cc-history-note">Documented page changes · newest first. Shared changes are identified separately. Dates follow the project archive timeline.</p><article class="cc-build-entry"><strong>v10.9 · Dec 04, 2026 (UTC)</strong><h3>Shared · Project presentation</h3><p>Standardized left-side Design Evolution and right-side page build history.</p></article><article class="cc-build-entry"><strong>v10.8 · Dec 04, 2026 (UTC)</strong><h3>Micro goal graph and reminders</h3><p>Zoomed goal axes and added in-app micro goal reminders in Notification Center.</p></article><article class="cc-build-entry"><strong>v10.5 · Dec 03, 2026</strong><h3>SCRUM #13 dynamic goals</h3><p>Account-linked savings and investment balances, four-week projections and saved micro goals.</p></article><article class="cc-build-entry"><strong>v9.3 · Dec 03, 2026</strong><h3>Shared · v9.3</h3><p>Phone-contained application popups, graph expansion, notifications and confirmation dialogs; internal scrolling for tall content.</p></article><article class="cc-build-entry"><strong>v8.4 · Dec 01, 2026</strong><h3>Shared · v8.4</h3><p>Standardized animated Saturn header artwork to 53.74 px tall across all 30 app pages, preserving aspect ratio and existing navigation. Lock and login panel artwork unchanged.</p></article><article class="cc-build-entry"><strong>v8.3 · Dec 01, 2026</strong><h3>Shared · v8.3</h3><p>Standardized previous-app-page back chevron on all 29 subpages, with Home fallback and signed-out restrictions. Home header unchanged.</p></article><article class="cc-build-entry"><strong>v7.2 · Nov 27, 2026</strong><h3>Shared · v7.2 — QC punch list #1</h3><p>Standardized notification and settings SVG controls on all 28 headers; preserved Home button handlers and relocated two refresh controls below headers. Signed-out restrictions retained.
+
+- v7.2 punch list #2: scalable multicolor credit gauge with score-band geometry and dynamic needle; existing credit controls preserved.
+
+- v7.2 punch list #3: visible SCRUM and Sprint identifiers added where missing, including lock screen and Updates placeholder. Home is a multi-story dashboard. Existing identifiers retained.
+
+### Punch list #4
+Header Saturn and Cosmic Cash branding link directly to SCRUM #40 Link &amp; Share on all 28 pages. SCRUM #64 is implemented as the existing animated visual activity indicator, with no separate link. GIF playback is not a guaranteed JavaScript freeze detector. Larger lock-screen asset unchanged.
+
+Punch list #5: risk-responsive growth chart and color accents; previous design archived as HTML/CSS/JS. #64 explanatory disclosure restored.
+
+- Punch list #5 refinement: SCRUM 33 projection defaults to compact chart; click to expand chart and annual breakdown. Existing planning controls retained.
+Test release also introduced colorful navigation, action buttons, state indicators and chart accents.</p></article><article class="cc-build-entry"><strong>v6.9 · Nov 27, 2026</strong><h3>Shared · v6.9</h3><p>Demo account session defaults to active for existing prototype users. Confirmed logout clears Cosmic Cash-prefixed local/session storage, persists a signed-out marker, and redirects app pages to Account Login. This is client-side demo gating, not real authentication.</p></article><article class="cc-build-entry"><strong>v5.1 · Nov 27, 2026</strong><h3>Shared · Template v5.1</h3><p>Version 5.1: animated transparent Saturn GIF in all live logo locations; original static PNG retained. GIF uses binary transparency and preserves source frame timing.</p></article><article class="cc-build-entry"><strong>v5.0 · Nov 27, 2026</strong><h3>Shared · Version 5.0</h3><p>Transparent background for the shared Hi-Def Saturn logo; original artwork and all application layouts retained.</p></article><article class="cc-build-entry"><strong>v4.9 · Nov 27, 2026</strong><h3>Shared · Template v4.9</h3><p>Version 4.9: Updated Saturn artwork across all 20 pages using supplied light-background PNG; cropped display asset, original and full source preserved.</p></article><article class="cc-build-entry"><strong>v4.3 · Nov 24, 2026</strong><h3>Shared · v4.3 — Design evolution</h3><p>Shared responsive history layout on all 18 pages. Added original Home, Shopping and Transfer artwork. Missing original artwork: Card Authorizations, Direct Bill Pay, Notification Center, and the pending Investments dashboard. No demo logic changed.</p></article><article class="cc-build-entry"><strong>v3.1 · Nov 24, 2026</strong><h3>Shared · Current project structure — v3.1</h3><p>HTML pages and index.html remain at the project root. CSS is in `styles/`, JavaScript in `scripts/`, and artwork and prototype snapshots in `images/`. Open the root folder in VS Code and launch index.html with Live Server. Older release notes below describe the historical flat structure.</p></article><article class="cc-build-entry"><strong>v2.3 · Nov 24, 2026</strong><h3>v2.3 — Financial Goals design history</h3><p>- Added a small side snapshot of the original Financial Goals prototype (from the supplied one-page PDF).
+- Snapshot is an image outside the phone frame; clicking it opens the full image.
+- On narrow screens the history panel moves below the phone.
+- Approved Goals phone layout, chart, status bar, navigation and app logic unchanged.</p></article><article class="cc-build-entry"><strong>v2.2 · Nov 20, 2026</strong><h3>v2.2 Status bar fix</h3><p>- Goals, Card Authorizations and Direct Bill Pay now keep the time, cellular signal, Wi-Fi and battery outside the scrolling content, fixed at the top of the phone.
+- The Home lock overlay also displays the matching status indicators with light contrast against the purple background.
+- No change to the approved navigation, cards, transaction data or phone frame.</p></article><article class="cc-build-entry"><strong>v2.1 · Nov 20, 2026</strong><h3>v2.1 visual polish</h3><p>- Replaced placeholder cellular/Wi-Fi/battery text with the same CSS-drawn status icons used on Home across Goals, Card Authorizations, and Direct Bill Pay.
+- Applied a consistent crisp, darker, flat phone frame on all four pages. No 3D effects.
+- Preserved existing functionality, layouts, and scrolling.</p></article><article class="cc-build-entry"><strong>v1.8 · Nov 20, 2026</strong><h3>Version 1.8 — Goals page layout</h3><p>- Approved Home page index, Scrum details, pop-ups and lock interaction unchanged.
+- Goals page uses same fixed phone viewport proportions and bottom navigation typography.
+- Savings and Investments grouped chart expanded from 80px to 218px; bars now use full available chart plot height, with larger labels and legend.
+- Goals content scrolls inside the phone so navigation stays visible even with added custom goals.
+- Financial figures are illustrative and custom goals remain stored locally.</p></article><article class="cc-build-entry"><strong>v1.0 · Nov 20, 2026</strong><h3>Clean template baseline</h3><p>Reindented HTML, repaired missing section closing tag and invalid CSS, removed obsolete chart styles and introduced shared phone width and accent tokens. Preserved Home and Goals behavior.</p></article><article class="cc-build-entry"><strong>Early build 6 · Nov 13, 2026</strong><h3>Combined monthly goals chart</h3><p>Combined savings and investments into a grouped two-color chart with a common dollar scale.</p></article><article class="cc-build-entry"><strong>Early build 5 · Nov 13, 2026</strong><h3>Monthly savings and investment charts</h3><p>Introduced monthly vertical savings and investment bar charts.</p></article><article class="cc-build-entry"><strong>Early build 4 · Nov 13, 2026</strong><h3>Financial Goals page</h3><p>Added savings and investment summary graphs, three sample goals and local Add Goal form.</p></article><p><a href="prototype-history.html">View complete project history →</a></p></aside></main>
+<dialog aria-labelledby="gpTitle" id="gpDialog"><div class="gp-head"><h2 id="gpTitle">4-Week Projections</h2><button aria-label="Close projections" id="gpClose">×</button></div><p>Explore your financial trajectory and set a micro goal.</p><div aria-label="Financial category" class="gp-tabs" id="gpTabs" role="group"></div><div class="gp-chart"><h3>Next 4 Weeks Projection</h3><p id="gpSource"></p><div class="gp-legend">━ Baseline   <span>┄ Micro goal</span></div><svg aria-label="Baseline and micro goal projections" id="gpLarge" role="img" viewbox="0 0 320 230"></svg><p aria-live="polite" id="gpResult"></p></div><form id="gpForm"><h3>🎯 Set Your Micro Goal</h3><label for="gpAmount" id="gpLabel"></label><div class="gp-entry"><input id="gpAmount" max="1000000" min="0" required="" step="0.01" type="number"/><button>Set Goal</button></div></form><button id="gpReminder" type="button">🔔 Set Micro Goal Reminder</button><p id="gpReminderStatus" role="status"></p><p class="gp-tip">💡 Small weekly steps can help you reach your goals faster. Projections are scenarios, not guaranteed returns.</p></dialog><dialog id="goalDialog">
 <form id="goalForm" method="dialog">
 <h2>
      Create a savings goal
     </h2>
 <label>
      Goal name
-     <input maxlength="45" name="name" placeholder="e.g. New Car" required=""/>
-</label>
+     <input maxlength="45" name="name" placeholder="e.g. New Car" required="">
+</input></label>
 <label>
      Target amount ($)
      <input min="1" name="target" placeholder="5000" required="" step="0.01" type="number"/>
@@ -152,9 +130,9 @@
 </form>
 </dialog>
 <p class="prototype-disclaimer">
-   Demo values only · Goals added here are stored in this browser, not linked to financial accounts.
+   Demo account balances and sample cash flows · Individual savings milestones are manually tracked.
   </p>
-<script src="scripts/goals.js">
+<script src="scripts/account-registry.js"></script><script src="scripts/goals-projection.js"></script><script src="scripts/goals.js">
 </script>
 <script src="scripts/popup-containment.js"></script></body>
 </html>

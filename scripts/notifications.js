@@ -5,6 +5,7 @@ const notices=[
 {id:'debt',category:'Debt',title:'Credit utilization alert',body:'Sample credit utilization has reached 78%. Review your balance and spending.',time:'Today',high:true,link:'debt-risk.html'},
 {id:'deposit',category:'Account',title:'Salary deposit received',body:'A sample $2,000 deposit was added to checking.',time:'Yesterday',link:'income.html'},
 {id:'patch',category:'Security',title:'Security update applied',body:'A sample security patch has been installed.',time:'Yesterday',link:'settings.html'}];
+try{const r=JSON.parse(localStorage.getItem('cosmicMicroRemindersV1')||'{}');for(const category of ['Income','Expenses','Investments','Savings']){const n=r[category];if(!n||!Number.isFinite(n.amount)||n.amount<=0||!Number.isFinite(n.id))continue;notices.unshift({id:'micro-'+category+'-'+n.id,category:'Goals',title:category+' micro goal reminder',body:'Take a moment to review your micro goals and your four-week '+category.toLowerCase()+' target of '+n.amount.toLocaleString('en-US',{style:'currency',currency:'USD'})+'.',time:'Reminder',link:'goals.html?micro='+category});}}catch{}
 const key='cosmicCash.notificationRead.v1';let read=new Set();try{const saved=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(saved))read=new Set(saved);}catch{}let filter='All';
 const list=document.querySelector('#noticeList');const dialog=document.querySelector('#noticeDialog');
 function save(){try{localStorage.setItem(key,JSON.stringify([...read]));}catch{}render();}

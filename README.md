@@ -331,3 +331,45 @@ Home balance amount reduced from 38px to 31px and balance panel from 137px to 11
 
 ### v9.5
 Home analytics heading: explicit 32px multicolor graph icon column and separate heading text to its right. Existing navigation and projection unchanged.
+
+## v9.6
+SCRUM #78 privacy preferences, Settings tab order and renamed headings. Local demo preferences only; optional sharing and recommendations default off. Original design images preserved.
+
+## v9.8
+SCRUM #80 Alerts Settings, notification navigation, local rules and delivery preferences. Existing spending, debt and bill rules are summarized with links to their original editors. No live alert engine.
+
+### v9.9
+Alert Settings tab and Alert & Notification Settings heading; colored SVG icons for channels, quiet hours, and custom rules. Internal tab identifiers retained for compatibility.
+
+### v10.0
+Savings displays connected account last four digits and sample checking deposits. Completed checking-to-savings transfers are recorded in local history without modifying balances twice. Scheduled and external transfers excluded. Earlier transfer logs lack structured source details and are not migrated.
+
+## v10.1
+Accounts MGMT and SCRUM #14 use shared simulated connection authorization: one second connecting, one second delay, then Yes/No institution sheet. No account is added before confirmation. Investment balances are random demo values from $100 to $50,000. Full-width account inputs.
+
+## v10.1
+Account linking now requires simulated institution confirmation after two one-second stages. Investment links receive a random positive sample balance ($1,000–$50,000). Account forms use full-width fields.
+
+### v10.2
+SCRUM #20: sliding Pending/Past transaction selector and simulated fraud reporting.
+
+### v10.3
+SCRUM #37 displays county/city and region using BigDataCloud reverse geocoding with coordinates rounded to two decimals. Requires internet and browser location permission. No coordinates stored or sent to retailers. Lookup failures display a retry message.
+
+## v10.4
+Shopping selection follows the planned purchase into price comparison and simulated API sync. Removal checkboxes and confirmation persist changes locally. Non-headphone offers are illustrative estimates, not live prices.
+
+## v10.5
+Goals: account registry balances, four-week scenario projections, saved category micro goals, team design reference. Income/expenses use Home sample monthly values; no historical balances or market forecasts are inferred.
+
+### v10.6
+Income page: varied sample deposits, stacked source colors, daily/monthly graph and source filtering. Other financial totals remain independent demo data.
+
+### v10.7
+Income sample data: $1,500 monthly rental income and three eBay deposits per full month, totaling $450–$827 across the twelve-month sample. Layout and other income unchanged.
+
+## v10.8
+Zoomed micro goal axes and local Notification Center reminders. Income/expense projections use starting monthly run rates.
+
+## v10.9
+Page-specific documented build history and left-side design references on all 31 app HTML pages. Shared release notes are labeled; historical notes are not a complete code-diff audit. Dates retained from archive timeline.
