@@ -373,3 +373,6 @@ Zoomed micro goal axes and local Notification Center reminders. Income/expense p
 
 ## v10.9
 Page-specific documented build history and left-side design references on all 31 app HTML pages. Shared release notes are labeled; historical notes are not a complete code-diff audit. Dates retained from archive timeline.
+
+## v11.0
+Reviewer login presentation restored; Home course subtitle updated. Reviewer entry: login.html. Demo accounts are browser-local; use fictional credentials.
